@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>myFondo: ride real roads, indoors</title>
+    <meta name="description" content="myFondo turns real roads into a 3D ride and drives your smart trainer along them. Early alpha for macOS and Windows." />
+    <meta property="og:title" content="myFondo: ride real roads, indoors" />
+    <meta property="og:description" content="Real roads in 3D, your smart trainer following every climb. Early alpha for macOS and Windows." />
+    <meta property="og:image" content="hero.jpg" />
+    <meta name="theme-color" content="#0b0a09" />
+    <link rel="preload" as="image" href="/myFondo/hero.jpg" />
+    <script type="module" crossorigin src="/myFondo/assets/index--BRxmgkv.js"></script>
+    <link rel="stylesheet" crossorigin href="/myFondo/assets/index-lt2CNuet.css">
+  </head>
+  <body>
+    <header class="top">
+      <a class="mark" href="#">myFondo</a>
+      <nav>
+        <a href="#what">What it does</a>
+        <a href="#download">Download</a>
+        <a href="#help">Install help</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner"><div class="hero-text">
+          <p class="badge"><span class="dot"></span> Early alpha <span id="hero-version"></span></p>
+          <h1>Ride real roads,<br />indoors.</h1>
+          <p class="lede">
+            myFondo builds a 3D world from the map around any route and drives your smart trainer along it:
+            every climb, every descent, at golden hour.
+          </p>
+          <div class="cta" id="hero-downloads">
+            <a class="button primary" href="#download">Download</a>
+          </div>
+          <p class="fineprint" id="hero-note">Free during the alpha. macOS 12 or later, Windows 10 or later.</p>
+        </div></div>
+      </section>
+
+      <section id="what" class="band">
+        <h2>What it does today</h2>
+        <div class="grid">
+          <article>
+            <h3>Real roads in 3D</h3>
+            <p>
+              Terrain, roads, rivers, woods, fields and towns, built from OpenStreetMap and open elevation data for
+              the route you ride.
+            </p>
+          </article>
+          <article>
+            <h3>Your trainer follows the road</h3>
+            <p>
+              Smart trainers over Bluetooth (FTMS) feel the gradient in SIM mode, or hold your target in ERG mode
+              for a structured workout. Virtual gears when a cadence sensor is paired.
+            </p>
+          </article>
+          <article>
+            <h3>Your sensors</h3>
+            <p>
+              Power meters, heart-rate straps and cadence sensors over Bluetooth, and ANT+ through a USB stick.
+              myFondo picks the best source for each number.
+            </p>
+          </article>
+          <article>
+            <h3>Workouts</h3>
+            <p>A catalogue of structured workouts, set against your FTP, ridden on the road of your choice.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="band alpha">
+        <h2>An early alpha</h2>
+        <p>
+          It runs, and we ride it, but expect rough edges. Things that aren't in the downloadable builds yet:
+          connecting Strava and uploading rides, and route suggestions. Both need our server, which comes next.
+          Builds aren't signed yet, so your system warns the first time you open one: <a href="#help">here's
+          what to do</a>.
+        </p>
+        <p>
+          Found a problem, or something you'd like? <a id="issues-link" href="https://github.com/ugobriasco/myFondo/issues">Tell us on GitHub</a>.
+        </p>
+      </section>
+
+      <section id="download" class="band">
+        <h2>Download <span class="version" id="version"></span></h2>
+        <div class="downloads" id="downloads"></div>
+        <details class="more">
+          <summary>ZIPs and checksums</summary>
+          <div class="downloads small" id="more-downloads"></div>
+          <p class="fineprint" id="checksums"></p>
+        </details>
+        <p class="fineprint">
+          Needs macOS 12 (Monterey) or later, or Windows 10 or 11 (64-bit); Bluetooth LE for trainers and sensors.
+          <a id="release-link" href="https://github.com/ugobriasco/myFondo/releases">All releases</a>
+        </p>
+      </section>
+
+      <section id="help" class="band">
+        <h2>Opening it the first time</h2>
+        <div class="grid two">
+          <article>
+            <h3>On a Mac</h3>
+            <ol>
+              <li>Open the DMG and drag <strong>myFondo</strong> to Applications, then open it. macOS says it
+                can't check it: click <em>Done</em>.</li>
+              <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down to "myFondo was
+                blocked…" and click <strong>Open Anyway</strong>. You only do this once per version.</li>
+              <li>If macOS says the app <em>is damaged</em>, run this once in Terminal:
+                <code>xattr -dr com.apple.quarantine /Applications/myFondo.app</code></li>
+              <li>Allow Bluetooth when asked: that's how myFondo finds your trainer.</li>
+            </ol>
+          </article>
+          <article>
+            <h3>On Windows</h3>
+            <ol>
+              <li>Run the installer. It installs for you only, no administrator needed. Or unpack the ZIP anywhere
+                and run <code>myFondo.exe</code>.</li>
+              <li>If Windows says it protected your PC: <strong>More info → Run anyway</strong>.</li>
+              <li>Bluetooth works as it is. An ANT+ USB stick needs the WinUSB driver once: install it for the
+                stick with <a href="https://zadig.akeo.ie">Zadig</a>.</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section id="privacy" class="band">
+        <h2>Privacy</h2>
+        <p>
+          myFondo runs on your computer. Your rides, workouts, settings and routes stay there. There are no
+          accounts, no analytics and no ads.
+        </p>
+        <p>
+          To draw the world around a route, the app downloads map and elevation data for that area from public
+          services: vector tiles from OpenFreeMap, map features from OpenStreetMap's Overpass servers, map tiles
+          from OpenStreetMap, and elevation tiles from AWS Open Data. Those requests say which area, not who you
+          are.
+        </p>
+        <p>
+          Connecting Strava isn't part of the alpha builds yet. Before it is, this page will say exactly what is
+          sent and kept.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) ·
+        Tiles from <a href="https://openfreemap.org">OpenFreeMap</a> © <a href="https://openmaptiles.org">OpenMapTiles</a> ·
+        Elevation: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain Tiles</a>
+        (SRTM, EU-DEM produced using Copernicus data, and others).
+      </p>
+      <p>
+        Its look began with <a href="https://github.com/jamiemarsland/golden-hour-ride">Golden Hour Ride</a> (MIT) ·
+        Type: <a href="https://github.com/googlefonts/manrope">Manrope</a> (OFL) · Textures:
+        <a href="https://polyhaven.com">Poly Haven</a> (CC0) · 3D: <a href="https://threejs.org">three.js</a> (MIT).
+      </p>
+      <p class="fineprint">myFondo is in early alpha and provided as is. The picture at the top is rendered by the app.</p>
+    </footer>
+
+  </body>
+</html>
