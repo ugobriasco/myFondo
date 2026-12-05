@@ -9,13 +9,17 @@
     <meta property="og:description" content="Real roads in 3D, your smart trainer following every climb. Early alpha for macOS and Windows." />
     <meta property="og:image" content="hero.jpg" />
     <meta name="theme-color" content="#0b0a09" />
+    <link rel="icon" href="/myFondo/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/myFondo/favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/myFondo/apple-touch-icon.png" />
+    <link rel="manifest" href="/myFondo/site.webmanifest" />
     <link rel="preload" as="image" href="/myFondo/hero.jpg" />
-    <script type="module" crossorigin src="/myFondo/assets/index--BRxmgkv.js"></script>
-    <link rel="stylesheet" crossorigin href="/myFondo/assets/index-lt2CNuet.css">
+    <script type="module" crossorigin src="/myFondo/assets/index-Ckmlg3Yq.js"></script>
+    <link rel="stylesheet" crossorigin href="/myFondo/assets/index-6UOczPIO.css">
   </head>
   <body>
     <header class="top">
-      <a class="mark" href="#">myFondo</a>
+      <a class="mark" href="#"><img src="/myFondo/favicon.svg" alt="" width="28" height="28" />myFondo</a>
       <nav>
         <a href="#what">What it does</a>
         <a href="#download">Download</a>
@@ -74,8 +78,9 @@
       <section class="band alpha">
         <h2>An early alpha</h2>
         <p>
-          It runs, and we ride it, but expect rough edges. Things that aren't in the downloadable builds yet:
-          connecting Strava and uploading rides, and route suggestions. Both need our server, which comes next.
+          It runs, and we ride it, but expect rough edges. There's no myFondo server yet, so place search, loops,
+          famous routes and Strava use your own free keys: a GraphHopper key and your own Strava API app. The app
+          shows you how to get them, under <i>Connections → Your keys</i>. Riding imported GPX files needs neither.
           Builds aren't signed yet, so your system warns the first time you open one: <a href="#help">here's
           what to do</a>.
         </p>
@@ -139,8 +144,17 @@
           are.
         </p>
         <p>
-          Connecting Strava isn't part of the alpha builds yet. Before it is, this page will say exactly what is
-          sent and kept.
+          Your keys (a GraphHopper key and your own Strava API app) stay on your computer, encrypted by your
+          system's key store (Keychain on macOS, the system's data protection on Windows). They go only to
+          the service they're for, and never to us: there is no myFondo server in the alpha. (Strava asks for a
+          Strava subscription to create an API app; without one, upload each ride's .fit file on strava.com.)
+        </p>
+        <p>
+          Searching a place or making a route sends the place you typed, or the route's points, to GraphHopper with
+          your key. Connecting Strava signs you in on Strava's own page; the tokens Strava gives back are kept,
+          encrypted, on your computer, with your first name and initial to show "Connected as …". Rides you upload
+          go straight from the app to Strava. Disconnecting revokes the app's access on Strava and deletes the
+          tokens; "Forget my keys" deletes everything.
         </p>
       </section>
     </main>
