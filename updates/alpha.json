@@ -1,0 +1,29 @@
+{
+  "format": "myfondo-update-feed",
+  "version": 1,
+  "channel": "alpha",
+  "latest": "0.1.0-alpha.9",
+  "minimum": "0.0.0",
+  "published": "2026-12-05T19:01:06Z",
+  "notes": "https://github.com/ugobriasco/myFondo/releases/tag/v0.1.0-alpha.9",
+  "files": {
+    "mac-arm64": {
+      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.9/myFondo-0.1.0-alpha.9-mac-arm64.dmg",
+      "sha512": "LT908afAoxOCdvW+K6ZJcxq8acgkXzwSguirXAsj7OKQZocPc07jHO78A6l0WizrKe7DQznJu0kSfTi0Wip7GQ==",
+      "size": 117985184,
+      "kind": "disk"
+    },
+    "mac-x64": {
+      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.9/myFondo-0.1.0-alpha.9-mac-x64.dmg",
+      "sha512": "PC+PUdv3Y2pjn8M4+EMicqUE9LmeyKwxRKAjr3CBFP1svLaPQ+V5/jsHhRdCEvWTCqWMOH5Tiz+1U1Gro5294A==",
+      "size": 124863637,
+      "kind": "disk"
+    },
+    "win-x64": {
+      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.9/myFondo-0.1.0-alpha.9-win-x64-setup.exe",
+      "sha512": "+1L5ijcUmNMVLJqP4kvj66oJp+jkC95LxvboEqYbdyTRrMcJXnDa/YQKcInzZU/OvsSFPHiGFyAGDk4r/IhayQ==",
+      "size": 111953458,
+      "kind": "installer"
+    }
+  }
+}
