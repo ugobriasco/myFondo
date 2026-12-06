@@ -2,27 +2,27 @@
   "format": "myfondo-update-feed",
   "version": 1,
   "channel": "alpha",
-  "latest": "0.1.0-alpha.10",
+  "latest": "0.1.0-alpha.11",
   "minimum": "0.0.0",
-  "published": "2026-12-05T20:21:09Z",
-  "notes": "https://github.com/ugobriasco/myFondo/releases/tag/v0.1.0-alpha.10",
+  "published": "2026-12-06T10:24:29Z",
+  "notes": "https://github.com/ugobriasco/myFondo/releases/tag/v0.1.0-alpha.11",
   "files": {
     "mac-arm64": {
-      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.10/myFondo-0.1.0-alpha.10-mac-arm64.dmg",
-      "sha512": "bWoTJX2W8F0L2WEmLFASJOMsM+AE4T3yI1pFkHvsbdZGDEOv+Bdb3hRL6iuTo8KdSs/gVVEyD/8kDg4UjZ6vwg==",
-      "size": 117966157,
+      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.11/myFondo-0.1.0-alpha.11-mac-arm64.dmg",
+      "sha512": "T/ZPrG+thaXSY/HwrMlYZU7BWMYTXSekB+4KUhxJo065LfwAYCdBQil3uhsM05usw9jWiIHZORwJliAmBiFqVg==",
+      "size": 117971911,
       "kind": "disk"
     },
     "mac-x64": {
-      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.10/myFondo-0.1.0-alpha.10-mac-x64.dmg",
-      "sha512": "spSB/rWL++KRXbbh2YHahFKi6G63/ByaVK+geismgSlqGMNWML/tMoowKJvdOEB1j3bQSiraN7H2M+JGPhj/QA==",
-      "size": 124837291,
+      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.11/myFondo-0.1.0-alpha.11-mac-x64.dmg",
+      "sha512": "HFoR0rGxbrAZo2m9KPUADMbh9BvmG6rw+L0U6tByQ4U/Rxe14+cZu5O4xf84EDOrJ45eL5SVdaQQGjgOWT5VuA==",
+      "size": 124841013,
       "kind": "disk"
     },
     "win-x64": {
-      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.10/myFondo-0.1.0-alpha.10-win-x64-setup.exe",
-      "sha512": "aJIm27K+oPblRRGMYof8p9F5LPv5idO3WCN71Bxs2Rtc28a8qHU54FRGwmyvHUTgTUhgkycxTMutUkrmzDva5A==",
-      "size": 111961000,
+      "url": "https://github.com/ugobriasco/myFondo/releases/download/v0.1.0-alpha.11/myFondo-0.1.0-alpha.11-win-x64-setup.exe",
+      "sha512": "B/MCym6Nd+ZYmbeuiGd3iR9JwFsHnhcf3tu0r/v6l4mRIsXpgO04x5GTP55/NGgIK5cjxxFELSOnExRynlwH1g==",
+      "size": 111962696,
       "kind": "installer"
     }
   }
