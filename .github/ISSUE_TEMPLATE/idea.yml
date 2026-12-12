@@ -1,0 +1,14 @@
+name: An idea
+description: Something myFondo could do, or do better.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "**Issues are public:** please don't include personal data."
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like to do, and why does it matter for your training?
+    validations:
+      required: true

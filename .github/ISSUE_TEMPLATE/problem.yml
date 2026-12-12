@@ -1,0 +1,40 @@
+name: Something doesn't work
+description: A problem with the app, a ride, a device or the website.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Issues are public:** please don't include personal data, ride files (.fit), keys
+        or Strava details.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: In the release's name, or *About myFondo* in the app's settings.
+      placeholder: 0.1.0-alpha.15
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Computer
+      options:
+        - Mac with Apple silicon (M1 or later)
+        - Mac with Intel
+        - Windows PC
+        - Browser
+    validations:
+      required: true
+  - type: input
+    id: devices
+    attributes:
+      label: Trainer and sensors
+      description: If it's about a device, which one and how it's connected (Bluetooth, ANT+).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. A screenshot helps.
+    validations:
+      required: true
